@@ -1,18 +1,3 @@
-
-/*
-  ESP32 + HC-SR04 + Relay
-
-  Sequence:
-    1. Object stays within 0-25 cm for at least 5 seconds -> ARMED
-    2. Object moves beyond 30 cm -> Relay ON for 5 seconds
-    3. Relay OFF -> System resets and starts again
-
-  Noise handling:
-    - Each reading = MEDIAN of 5 raw samples
-    - Short glitches are ignored
-    - Moved away must be confirmed by 3 consecutive readings
-*/
-
 // ===== Pins =====
 #define TRIG_PIN   18
 #define ECHO_PIN   19
